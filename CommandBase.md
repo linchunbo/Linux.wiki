@@ -107,3 +107,24 @@ nano
 nano xxyy
 使用nano打开xxyy文本
 ```
+
+###系统查看
+```
+uname
+查看系统的名字
+
+uname -i
+系统版本
+
+uname -r 
+内核版本
+
+uname -a
+所有的信息
+```
+
+###查看系统信息2
+```
+lsb_release -a
+查看系统的信息
+```
